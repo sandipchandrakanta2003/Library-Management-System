@@ -1,0 +1,10 @@
+201,Python Basics,Guido,Available
+202,Java Programming,James,Issued
+203,Data Structures,Narasimha,Available
+204,Operating Systems,Galvin,Available
+205,Computer Networks,Tanenbaum,Issued
+206,DBMS,Korth,Available
+207,Machine Learning,Andrew Ng,Available
+208,Artificial Intelligence,Stuart Russell,Issued
+209,C Programming,Dennis Ritchie,Available
+210,Web Development,MDN,Available
