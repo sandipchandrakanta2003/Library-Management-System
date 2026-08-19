@@ -1,16 +1,16 @@
 FILE_NAME = "books.txt"
 
-def read_books():
+def save_book(book):
+    with open(FILE_NAME, "a") as file:
+        file.write(str(book) + "\n")
+
+def load_books():
+    books = []
     try:
         with open(FILE_NAME, "r") as file:
-            return file.readlines()
+            for line in file:
+                books.append(line.strip().split(","))
     except FileNotFoundError:
-        return []
+        pass
 
-def save_books(book):
-    with open(FILE_NAME, "a") as file:
-        file.write(book + "\n")
-
-def write_books(books):
-    with open(FILE_NAME, "w") as file:
-        file.writelines(books)
+    return books
